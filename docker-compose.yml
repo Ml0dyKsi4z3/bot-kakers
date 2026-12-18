@@ -1,0 +1,13 @@
+services:
+  bot:
+    build: .
+    container_name: crate-bot
+    restart: unless-stopped
+    env_file: .env
+    ports:
+      - "${PORT:-3000}:${PORT:-3000}"
+    volumes:
+      - crate-data:/app/data
+
+volumes:
+  crate-data:
