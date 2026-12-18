@@ -339,6 +339,6 @@ This project is released under the MIT License. See the [LICENSE](LICENSE) file 
 
 <div align="center">
 
-Made for the Kakers community.
+Made for the HERBATNIKI community.
 
 </div>
