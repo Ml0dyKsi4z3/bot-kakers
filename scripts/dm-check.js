@@ -14,7 +14,7 @@ const checks = [
   ['dminbox.js istnieje', fs.existsSync(path.join(__dirname, '..', 'src', 'panel', 'dminbox.js'))],
   ['web.js ma trasę GET /dm', has('src/panel/web.js', "path === '/dm'")],
   ['web.js ma trasę POST /dm/send', has('src/panel/web.js', "path === '/dm/send'")],
-  ['web.js podłącza dminbox', has('src/panel/web.js', "require('../src/panel/dminbox.js')")],
+  ['web.js podłącza dminbox', has('src/panel/web.js', "require('./dminbox')")],
   ['index.js uruchamia dminbox', has('src/index.js', 'dminbox.start')],
   ['index.js ma intent DirectMessages', has('src/index.js', 'GatewayIntentBits.DirectMessages')],
   ['panelpro.js ma menu 💬 DM', has('src/panel/panelpro.js', '💬 DM')],
