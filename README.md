@@ -62,3 +62,30 @@ This project is released under the MIT License. See the [LICENSE](LICENSE) file 
 Made for the Kakers community.
 
 </div>
+
+
+---
+
+## Struktura projektu / Project structure
+
+```text
+src/
+  core/          # Baza danych i wspólne narzędzia
+  discord/       # Integracja Discord, zaproszenia i obsługa serwera
+  economy/       # Skrzynki, losowania i nagrody
+  levels/        # System poziomów i karty XP
+  moderation/    # Moderacja i panel moderacyjny
+  panel/         # Panel WWW, logowanie i moduły administracyjne
+  themes/        # Motywy i personalizacja wyglądu
+  index.js       # Główna logika uruchomieniowa
+scripts/         # Narzędzia administracyjne i diagnostyczne
+patches/         # Archiwalne skrypty patchujące (nie uruchamiać przy starcie)
+index.js         # Stabilny punkt wejścia dla Node.js i Dockera
+```
+
+### Przydatne polecenia / Useful commands
+
+- `npm start` — uruchamia bota / starts the bot.
+- `npm run check:dm` — sprawdza integrację skrzynki DM / checks the DM inbox integration.
+- `npm run recover:boxes` — uruchamia narzędzie odzyskiwania danych skrzynek w trybie raportu / runs the crate recovery tool in report-only mode.
+

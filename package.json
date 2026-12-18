@@ -5,7 +5,9 @@
   "private": true,
   "main": "index.js",
   "scripts": {
-    "start": "node index.js"
+    "start": "node index.js",
+    "check:dm": "node scripts/dm-check.js",
+    "recover:boxes": "node scripts/recover-boxes.js"
   },
   "engines": {
     "node": ">=20"

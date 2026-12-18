@@ -2,12 +2,12 @@
 
 ## Polski
 
-Ten katalog przechowuje pomocnicze skrypty patchujące używane podczas wcześniejszego rozwoju bota. Nie są one częścią standardowego procesu uruchamiania aplikacji i nie należy uruchamiać ich ponownie bez sprawdzenia ich zawartości oraz celu.
+Ten katalog przechowuje archiwalne, pomocnicze skrypty patchujące używane podczas wcześniejszego rozwoju bota. Nie są częścią standardowego procesu uruchamiania aplikacji i nie należy ich uruchamiać ponownie bez ręcznej weryfikacji.
 
-Właściwy kod bota znajduje się w katalogu głównym repozytorium.
+Skrypty zostały napisane dla wcześniejszej, płaskiej struktury projektu. Aktualny kod aplikacji znajduje się w katalogu `src/`, więc starsze patche mogą wymagać ręcznego dostosowania ścieżek.
 
 ## English
 
-This directory stores auxiliary patch scripts used during earlier bot development. They are not part of the standard application startup process and should not be re-run without reviewing their contents and purpose.
+This directory stores historical helper patch scripts used during earlier bot development. They are not part of the normal application startup process and should not be re-run without manual review.
 
-The bot's main source code remains in the repository root.
+These scripts were written for the previous flat project layout. The current application source lives under `src/`, so older patches may need their paths updated before they can be used.
